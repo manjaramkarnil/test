@@ -1,0 +1,31 @@
+<div class="row">
+    <div class="col-12">
+        
+         <table class="table table-responsive">
+  <thead class="thead-dark">
+                <tr>
+                    <th>Sr.no</th>
+                    <th>Title</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Image</th>
+                </tr>
+                 </thead>
+                <tbody>
+                   <tr *ngFor="let pro of productArr let i = index" (click)="Ondetail(pro)">
+  <td>{{ i + 1 }}</td>
+  <td>{{ pro.title }}</td>
+  <td>{{ pro.price }}</td>
+  <td>{{ pro.description }}</td>
+  <td>{{ pro.category }}</td>
+  <td><img [src]="pro.image" width="130" height="130"></td>
+</tr>
+                </tbody>
+           
+           </table>
+        
+
+        
+    </div>
+</div>

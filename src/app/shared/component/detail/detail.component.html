@@ -1,0 +1,27 @@
+<div class="product-container">
+  <div class="product-card">
+    <mat-card >
+      <!-- Product Image -->
+      <img mat-card-image [src]="_product.image" alt="_pductduct Image" class="product-image">
+
+      <!-- Title and Category -->
+      <mat-card-header>
+        <mat-card-title>{{ _product.title }}</mat-card-title>
+        <mat-card-subtitle>{{ _product.category }}</mat-card-subtitle>
+      </mat-card-header>
+
+      <!-- Description -->
+      <mat-card-content>
+        <p class="description">{{ _product.description }}</p>
+        <p class="price"> Price: ₹{{ _product.price }}</p>
+      </mat-card-content>
+
+      <!-- Buttons -->
+      <mat-card-actions>
+        <button mat-raised-button color="primary">Buy Now</button>
+        <button mat-stroked-button color="accent" (click)="AddProduct(_product)">Add to Cart</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>
+

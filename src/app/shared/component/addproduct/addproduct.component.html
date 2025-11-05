@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>Added Product List</h2>
+
+  <!-- Debug JSON view -->
+  <pre>{{ addproductArr | json }}</pre>
+
+  <!-- Message when no products -->
+  <p *ngIf="addproductArr.length === 0">No products added yet.</p>
+
+  <!-- Product List -->
+  <ul *ngIf="addproductArr.length > 0" class="product-list">
+    <li *ngFor="let product of addproductArr; let i = index" class="product-item">
+      <h3>{{ i + 1 }}. {{ product.title }}</h3>
+      <p><strong>Price:</strong> ₹{{ product.price }}</p>
+      <p><strong>Description:</strong> {{ product.description }}</p>
+      <p><strong>Category:</strong> {{ product.category }}</p>
+      <img [src]="product.image" alt="{{ product.title }}" class="product-img">
+    </li>
+  </ul>
+</div>
